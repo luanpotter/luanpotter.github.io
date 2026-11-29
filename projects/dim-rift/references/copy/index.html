@@ -25,33 +25,53 @@
 <h2 id="capitalization" tabindex="-1">Capitalization</h2>
 <ul>
 <li>card types (creature, artifact, monument) should be lowercase</li>
+<li><code>Creature Token</code> is capitalized (e.g. &quot;When [this] connects to at least 3 Creature Tokens: [...]&quot;)</li>
 </ul>
 <h2 id="references" tabindex="-1">References</h2>
 <ul>
-<li><code>[this]</code> is used to refer to the card itself. Sometimes it can also be used to refer to &quot;this card's zone&quot;</li>
+<li><code>[this]</code> is used to refer to the card itself (e.g. &quot;[this] is [Protected] until end of turn.&quot;)</li>
+<li><code>connected [...]</code> for the cards [this]'s arrows reach (e.g. &quot;Connected creatures get +1 [Might].&quot;), and <code>[...] connects to [...]</code> where a card's arrows reach another (e.g. &quot;When [this] connects to at least 3 Creature Tokens: [...]&quot;; &quot;A card that connects to [this] also connects to everything [this] connects to.&quot;)</li>
 </ul>
 <h2 id="costs-%26-effects" tabindex="-1">Costs &amp; Effects</h2>
 <ul>
 <li>
-<p><code>consume [any] [x in numerical form] mana</code></p>
+<p><code>consume [any] [x in numerical form] mana</code>, as a cost or as an effect taking mana off a card (e.g. &quot;it consumes 1 mana&quot;)</p>
 </li>
 <li>
 <p><code>collect [x in numerical form] mana on [...]</code></p>
 </li>
 <li>
-<p><code>deal [x in numerical form] damage to</code> (e.g. &quot;deal 1 damage to target&quot;)</p>
+<p><code>move [x in numerical form/all] mana from [...] to [...]</code> for mana going from one card to another (e.g. &quot;Move 1 mana from target to [this].&quot;)</p>
+</li>
+<li>
+<p>a count of &quot;at least&quot; or &quot;up to&quot; takes the plural, even at 1, since it allows more (e.g. &quot;Sac at least 1 artifacts: summon.&quot;)</p>
+</li>
+<li>
+<p><code>[...]; [...]: [effect]</code>: what an effect needs, its trigger, conditions and costs, comes before the <code>:</code>, separated by <code>;</code> (e.g. &quot;Consume any 3 mana; sac a non-[Blessed] face-up creature: summon.&quot;; &quot;When summoned; target all connected face-up creatures: [...]&quot;)</p>
+</li>
+<li>
+<p><code>deal [x in numerical form] damage to</code> (e.g. &quot;deal 1 damage to target&quot;), including to the card itself (e.g. &quot;Deal 1 damage to [this]; then, destroy target artifact.&quot;)</p>
 </li>
 <li>
 <p>note: on very rare cases, non-creature cards will use damage counters. for those cases the wording should be <code>put [x] damage counter[s] on [this]</code>.</p>
 </li>
 <li>
-<p><code>[this/creature] heals [x in numerical form/all] damage</code> (e.g. &quot;[this] heals 2 damage&quot;)</p>
+<p><code>heal [x in numerical form/all] damage [from ...]</code> (e.g. &quot;heal 1 damage from selected face-up creature&quot;; &quot;heal 1 damage and [Cleanse] selected face-up creature&quot;; &quot;heal 2 damage&quot; as a choice of what happens to a target)</p>
+</li>
+<li>
+<p><code>[...]; [...]</code> for two effects landing at once (e.g. &quot;deal 1 damage to target creature; it consumes 1 mana.&quot;)</p>
 </li>
 <li>
 <p><code>[...]; then, [...]</code> for a step resolving after the one before it (e.g. &quot;[March]; then, [Burst].&quot;)</p>
 </li>
 <li>
 <p><code>[...]; then, if you did, [...]</code> for a step resolving only if the one before it was fully done (e.g. &quot;[Sidestep] target; then, if you did, it is [Suppressed].&quot;)</p>
+</li>
+<li>
+<p>never <code>then</code> without the <code>;</code> before it</p>
+</li>
+<li>
+<p><code>you can [...]</code> for a step its controller may decline (e.g. &quot;When summoned: you can [Equip] [this].&quot;)</p>
 </li>
 </ul>
 <h2 id="terms" tabindex="-1">Terms</h2>
@@ -67,6 +87,7 @@
 <li><code>When summoned: [...]</code></li>
 <li><code>When flipped: [...]</code></li>
 <li><code>When [this] fights another creature: [...]</code></li>
+<li><code>When summoned; target all connected face-up creatures: [...]</code></li>
 </ul>
 <h2 id="replacement-effects" tabindex="-1">Replacement Effects</h2>
 <p>Continuous effects, implemented as hooks, worded as:</p>
@@ -75,15 +96,15 @@
 </ul>
 <h2 id="turn-phases" tabindex="-1">Turn Phases</h2>
 <ul>
-<li><code>until the end of turn</code></li>
-<li><code>When at the end of [your/each] turn: [...]</code></li>
+<li><code>until end of turn</code> for anything lasting the turn (e.g. &quot;[this] gets +3 [Might] until end of turn.&quot;)</li>
+<li><code>at the end of [your/each] turn</code> for anything happening then, a trigger included (e.g. &quot;When at the end of each turn: [...]&quot;; &quot;[...] can [Transform] at the end of each turn.&quot;)</li>
 </ul>
 
 </main>
 <footer>
   <p>&copy; 2024 Dimensional Rift • Version [<span id="version">dev</span>]</p>
   <script>
-    const deploymentVersion = "d1bd281c"; // Will be replaced during deploy
+    const deploymentVersion = "41278992"; // Will be replaced during deploy
     if (!deploymentVersion.startsWith("[[[")) {
       document.getElementById("version").textContent = deploymentVersion;
     }
