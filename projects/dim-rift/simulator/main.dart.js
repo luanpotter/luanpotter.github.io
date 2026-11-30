@@ -9742,7 +9742,7 @@ case 3:q="an active blocker may be declared"
 break
 case 4:q="First Strike, so its blow lands first against an active blocker"
 break
-default:q=p}if(s!==B.jy&&a.c.gag().a7(b).gpX()===0)return A.tp(B.mr,"ATK 0","Striking with 0 Might, so it deals no damage: "+q)
+default:q=p}if(s!==B.jy&&a.c.gag().a7(b).gpX()===0)return A.tp(B.mr,"ATK","Striking with 0 Might, so it deals no damage: "+q)
 A:{if(B.jy===s){s=B.mt
 break A}if(B.nk===s){s=B.j4
 break A}if(B.nh===s||B.ni===s||B.nj===s){s=B.j3
