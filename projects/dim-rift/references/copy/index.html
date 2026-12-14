@@ -31,6 +31,7 @@
 <ul>
 <li><code>[this]</code> is used to refer to the card itself (e.g. &quot;[this] is [Protected] until end of turn.&quot;)</li>
 <li><code>connected [...]</code> for the cards [this]'s arrows reach (e.g. &quot;Connected creatures get +1 [Might].&quot;), and <code>[...] connects to [...]</code> where a card's arrows reach another (e.g. &quot;When [this] connects to at least 3 Creature Tokens: [...]&quot;; &quot;A card that connects to [this] also connects to everything [this] connects to.&quot;)</li>
+<li><code>target</code> for a card or zone picked through [this]'s arrows, and <code>select</code> for one picked without them (e.g. &quot;Consume any 3 mana; select a face-up creature you control: selected creature [Swap | Swaps] with target.&quot;); <code>choose</code> only for numbered options (e.g. &quot;for each target, choose either: (1) [...]; or (2) [...]&quot;)</li>
 </ul>
 <h2 id="costs-%26-effects" tabindex="-1">Costs &amp; Effects</h2>
 <ul>
@@ -104,7 +105,7 @@
 <footer>
   <p>&copy; 2024 Dimensional Rift • Version [<span id="version">dev</span>]</p>
   <script>
-    const deploymentVersion = "3e168339"; // Will be replaced during deploy
+    const deploymentVersion = "babb441b"; // Will be replaced during deploy
     if (!deploymentVersion.startsWith("[[[")) {
       document.getElementById("version").textContent = deploymentVersion;
     }

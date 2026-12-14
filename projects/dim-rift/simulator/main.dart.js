@@ -8384,7 +8384,7 @@ p.ac(q)
 p.O()
 q=a==null?B.h:a
 o=A.aB()
-l=new A.Gw(g,l,B.fF,!1,$,r,0,n,o,p,q,n,0)
+l=new A.Gw(g,l,B.fG,!1,$,r,0,n,o,p,q,n,0)
 l.aE(c,n,e)
 l.aH(a,b,c,n,0,d,e,n,s)
 l.ze(a,b,n,n,c,n,0,m,d,e,n,f,g)
@@ -8580,7 +8580,7 @@ o=new A.ax(o,new Float32Array(2))
 o.ac(p)
 o.O()
 p=A.aB()
-q=new A.Sl(b,!0,m,!0,B.fF,!1,$,q,0,n,p,o,B.h,n,0)
+q=new A.Sl(b,!0,m,!0,B.fG,!1,$,q,0,n,p,o,B.h,n,0)
 q.aE(n,n,n)
 q.aH(n,n,n,n,0,n,n,n,r)
 q.ze(n,n,n,n,n,n,0,s,n,n,n,n,m)
@@ -8702,7 +8702,7 @@ s.aE(p,p,p)
 s.aH(p,p,p,p,0,p,p,p,p)
 s.hw(p,b)
 break
-case 2:s=A.b5V(B.fE,B.XR,t.io)
+case 2:s=A.b5V(B.fF,B.XR,t.io)
 r=new A.m(new Float32Array(2))
 q=$.a3()
 q=new A.ax(q,new Float32Array(2))
@@ -8714,7 +8714,7 @@ s.aE(p,p,p)
 s.aH(p,p,p,p,0,p,p,p,p)
 s.hw(p,b)
 break
-case 3:s=A.b5V(B.fN,B.XM,t.Nf)
+case 3:s=A.b5V(B.fD,B.XK,t.Nf)
 r=new A.m(new Float32Array(2))
 q=$.a3()
 q=new A.ax(q,new Float32Array(2))
@@ -12615,7 +12615,7 @@ h=A.E(new A.aZ(j,i),i.i("t.E"))
 j=A.a([],t.s)
 for(q=0;q<4;++q)for(i=[1,2,3,4,5],p=B.bO[q].b+"-",o=0;o<5;++o)j.push(p+i[o])
 i=A.a([],t.Wy)
-for(q=0;q<3;++q)i.push(new A.M("placeholder-art",B.fJ[q].b))
+for(q=0;q<3;++q)i.push(new A.M("placeholder-art",B.fK[q].b))
 for(p=h.length,q=0;q<h.length;h.length===p||(0,A.e)(h),++q)i.push(new A.M("cards",h[q]))
 for(p=j.length,q=0;q<j.length;j.length===p||(0,A.e)(j),++q)i.push(new A.M("tokens",j[q]))
 s=2
@@ -12819,7 +12819,7 @@ case 2:q=b
 p=t.vz
 o=$.u5
 s=3
-return A.q(A.xa(B.fD,new A.auD(q),t.Zl,p),$async$oK)
+return A.q(A.xa(B.fE,new A.auD(q),t.Zl,p),$async$oK)
 case 3:o.b=b
 o=$.jn
 s=4
@@ -12835,7 +12835,7 @@ return A.q(A.ef(q,4,0),$async$oK)
 case 6:o.b=b
 o=$.VG
 s=7
-return A.q(A.xa(B.fJ,new A.auF(q),t.cn,p),$async$oK)
+return A.q(A.xa(B.fK,new A.auF(q),t.cn,p),$async$oK)
 case 7:o.b=b
 o=$.beb
 s=8
@@ -13590,12 +13590,12 @@ awn(a){return A.js(new A.dY(new A.N(B.k,new A.awo(A.oz(a.c,a.b.geM())),t.Pq),t.p
 b4x(a){return A.js(new A.dY(new A.N(B.k,new A.awp(A.oz(a.c,a.b.geM())),t.Rw),t.t4))},
 bAE(a){return!a.ga3x()&&a.d.length===0&&a.x==null},
 bAD(a,b){var s
-A:{if(a instanceof A.vm||a instanceof A.eM){s=B.fI
+A:{if(a instanceof A.vm||a instanceof A.eM){s=B.fJ
 break A}if(a instanceof A.c0){s=A.bAF(a.gbJ(),A.b2l(a,b,b+1,!1),b)
-break A}if(a instanceof A.xx){s=B.fI
+break A}if(a instanceof A.xx){s=B.fJ
 break A}s=null}return s},
 bAF(a,b,c){var s,r,q,p
-if(b.length>c)return B.fI
+if(b.length>c)return B.fJ
 s=A.a([],t.n_)
 for(r=b.length,q=0;q<b.length;b.length===r||(0,A.e)(b),++q){p=b[q].a
 if(A.b5H(a,p)==null)s.push(p)}return s},
@@ -14816,7 +14816,7 @@ b.a=s
 b.a=s+'"}'},
 byu(a){var s,r,q,p=new A.aO4()
 if(a.B(123,125)){s=0
-do{r=a.L(B.fM,s)
+do{r=a.L(B.fN,s)
 switch(r){case 0:p.a=A.T(B.k,a.C())
 break
 default:a.K()}s=r+1}while(a.A(125))}q=p.a
@@ -15148,7 +15148,7 @@ b.a=s
 b.a=s+'"}'},
 bCd(a){var s,r,q,p=new A.aOR()
 if(a.B(123,125)){s=0
-do{r=a.L(B.fM,s)
+do{r=a.L(B.fN,s)
 switch(r){case 0:p.a=A.T(B.k,a.C())
 break
 default:a.K()}s=r+1}while(a.A(125))}q=p.a
@@ -15435,7 +15435,7 @@ b.a=s
 b.a=s+'"}'},
 bGq(a){var s,r,q,p=new A.aPQ()
 if(a.B(123,125)){s=0
-do{r=a.L(B.fM,s)
+do{r=a.L(B.fN,s)
 switch(r){case 0:p.a=A.T(B.k,a.C())
 break
 default:a.K()}s=r+1}while(a.A(125))}q=p.a
@@ -15450,7 +15450,7 @@ b.a=s
 b.a=s+'"}'},
 bH2(a){var s,r,q,p=new A.aPZ()
 if(a.B(123,125)){s=0
-do{r=a.L(B.fM,s)
+do{r=a.L(B.fN,s)
 switch(r){case 0:p.a=A.T(B.k,a.C())
 break
 default:a.K()}s=r+1}while(a.A(125))}q=p.a
@@ -21506,7 +21506,7 @@ return!0},
 bcx(a){return A.F(A.h(12059,a.a.a))},
 bxF(a){var s,r,q,p=new A.aO_()
 if(a.B(123,125)){s=0
-do{r=a.L(B.fM,s)
+do{r=a.L(B.fN,s)
 switch(r){case 0:p.a=A.T(B.k,a.C())
 break
 default:a.K()}s=r+1}while(a.A(125))}q=p.a
@@ -21587,7 +21587,7 @@ if(a.B(123,125)){s=0
 do{r=a.L(B.MO,s)
 switch(r){case 0:o.a=a.C()
 break
-case 1:o.b=A.T(B.fN,a.C())
+case 1:o.b=A.T(B.fD,a.C())
 break
 case 2:if(a.ae("null"))o.c=B.a_
 else o.c=A.qS(a)
@@ -21609,7 +21609,7 @@ if(a.B(123,125)){s=0
 do{r=a.L(B.MK,s)
 switch(r){case 0:o.a=a.C()
 break
-case 1:o.b=A.T(B.fE,a.C())
+case 1:o.b=A.T(B.fF,a.C())
 break
 case 2:if(a.ae("null"))o.c=B.a_
 else o.c=A.qS(a)
@@ -21646,7 +21646,7 @@ do{p=a.L(B.MN,q)
 switch(p){case 0:n.a=a.C()
 break
 case 1:o=A.p(s,r)
-if(a.B(123,125))do o.l(0,A.T(B.fD,a.hn()),a.bS())
+if(a.B(123,125))do o.l(0,A.T(B.fE,a.hn()),a.bS())
 while(a.A(125))
 n.b=o
 break
@@ -23324,7 +23324,7 @@ A.aI(b,s)}b.a+="}"},
 b1T(a){var s,r,q,p,o=new A.aN3()
 if(a.B(123,125)){s=0
 do{r=a.L(B.PO,s)
-switch(r){case 0:o.a=A.T(B.fN,a.C())
+switch(r){case 0:o.a=A.T(B.fD,a.C())
 break
 case 1:o.b=A.qS(a)
 break
@@ -23359,7 +23359,7 @@ A.aI(b,s)}b.a+="}"},
 b2_(a){var s,r,q,p,o=new A.aN5()
 if(a.B(123,125)){s=0
 do{r=a.L(B.ON,s)
-switch(r){case 0:o.a=A.T(B.fE,a.C())
+switch(r){case 0:o.a=A.T(B.fF,a.C())
 break
 case 1:o.b=A.qS(a)
 break
@@ -23400,7 +23400,7 @@ A.aI(b,s)}b.a+="}"},
 b23(a){var s,r,q,p,o,n=new A.aN6()
 if(a.B(123,125)){s=0
 do{r=a.L(B.MB,s)
-switch(r){case 0:n.a=A.T(B.fD,a.C())
+switch(r){case 0:n.a=A.T(B.fE,a.C())
 break
 case 1:n.b=a.bS()
 break
@@ -25334,9 +25334,9 @@ Mw:function Mw(){},
 M5:function M5(a,b){this.a=a
 this.b=b},
 b5U(){var s=A.E(B.bx,t.dN)
-B.b.q(s,B.fE)
-B.b.q(s,B.fN)
+B.b.q(s,B.fF)
 B.b.q(s,B.fD)
+B.b.q(s,B.fE)
 return s},
 bk5(a){var s=A.b5U()
 return A.js(new A.U(s,new A.aK5(a),A.L(s).i("U<1>")))},
@@ -38754,13 +38754,13 @@ for(s=0;s<12;++s)r.push("abcdefghijklmnopqrstuvwxyz0123456789"[a.jK(36)])
 return B.b.ku(r)},
 bMz(a){var s,r,q,p=A.a([],t.s)
 for(s=0;s<1;++s){r=a[s]
-q=A.a1u(B.fK)
+q=A.a1u(B.fL)
 q=q==null?null:q.length===0
 if(q!==!1)return""
-q=A.a1u(B.fK)
+q=A.a1u(B.fL)
 q=q==null?null:q.length===0
 if(q!==!1)A.u(A.bh("Provided type group "+r.h(0)+' does not allow all files, but does not set any of the web-supported filter categories. At least one of "extensions", "mimeTypes", or "webWildCards" must be non-empty for web if anything is non-empty.',null))
-if(A.a1u(B.fK)!=null){q=A.a1u(B.fK)
+if(A.a1u(B.fL)!=null){q=A.a1u(B.fL)
 q.toString
 B.b.q(p,new A.N(q,A.bQy(),A.L(q).i("N<1,f>")))}}return B.b.aK(p,",")},
 bM0(a){return a.length!==0&&a[0]!=="."?"."+a:a},
@@ -40794,7 +40794,7 @@ $2(a,b){this.a.$2(B.b.hG(a,t.m),b)},
 $S:489}
 A.b09.prototype={
 $1(a){var s=A.ek(a)
-if(B.XK.t(0,B.b.gX(s.gy5())))return s.h(0)
+if(B.XL.t(0,B.b.gX(s.gy5())))return s.h(0)
 v.G.window.console.error("URL rejected by TrustedTypes policy flutter-engine: "+a+"(download prevented)")
 return null},
 $S:484}
@@ -45590,7 +45590,7 @@ Ew(a){var s
 if(this.b==null)return!0
 s=$.c9
 if((s==null?$.c9=A.f0():s).b)return!0
-if(!B.XL.t(0,a.type))return!0
+if(!B.XM.t(0,a.type))return!0
 if(!J.J(a.target,this.b))return!0
 s=$.c9;(s==null?$.c9=A.f0():s).sFc(!0)
 this.p()
@@ -57196,7 +57196,7 @@ q.K6("Symbols",h)
 p=h.b+18
 o=$.u5.a,n=0
 case 2:if(!(n<3)){s=4
-break}m=B.fD[n]
+break}m=B.fE[n]
 l=$.u5.b
 if(l===$.u5)A.u(A.kA(o))
 l=l.a.j(0,m)
@@ -58435,7 +58435,7 @@ n=new A.ax(n,new Float32Array(2))
 n.ac(o)
 n.O()
 o=A.aB()
-o=new A.X5(B.fH,B.fd,p,A.p(a,r),!1,b,o,n,B.h,b,200)
+o=new A.X5(B.fI,B.fd,p,A.p(a,r),!1,b,o,n,B.h,b,200)
 o.aH(b,b,b,b,0,b,200,b,b)
 c.ao(o)
 for(m=0;m<5;++m){l=B.lS[m]
@@ -58493,7 +58493,7 @@ l=a.a.y
 l===$&&A.b()
 l=l.gcg().a.a.f!=null?a:null
 s=l==null?null:l.gdV().b.gKa()
-if(s==null)s=B.fH
+if(s==null)s=B.fI
 for(l=s.length,r=0;r<s.length;s.length===l||(0,A.e)(s),++r){q=s[r]
 p=q.a
 k.E(0,p)
@@ -59076,7 +59076,7 @@ if(m==null)s=n
 else{m=m.gdV().b.b.j(0,l)
 m.toString
 s=m}r=s==null?n:s.DX(k).c
-if(r==null)r=B.fH
+if(r==null)r=B.fI
 m=A.kM(k)
 o.cM=B.b.b2(a.goq().b,new A.aho(new A.cH(l,m)))
 q=k===B.dC
@@ -59185,7 +59185,7 @@ s.iQ=s.aiw(a.a.gh1())
 s.km=s.arN(a)
 s.a3Q(s.iQ.length)},
 aiw(a){var s=a.e
-if(a.c!==B.ei||s==null)return B.fH
+if(a.c!==B.ei||s==null)return B.fI
 return s.a.j(0,this.W).c},
 arN(a){var s=a.gc3()
 if(s.r||s.Qf(this.W))return B.cR
@@ -60846,7 +60846,7 @@ n=new A.ax(n,new Float32Array(2))
 n.ac(o)
 n.O()
 o=A.aB()
-p=new A.N8(new A.aJ1(l),s,!0,B.fF,!1,$,p,0,k,o,n,B.h,k,0)
+p=new A.N8(new A.aJ1(l),s,!0,B.fG,!1,$,p,0,k,o,n,B.h,k,0)
 p.aE(k,k,k)
 p.aH(k,-1.5707963267948966,k,k,0,k,k,k,q)
 p.ze(k,-1.5707963267948966,k,k,k,k,0,r,k,k,k,k,s)
@@ -60867,7 +60867,7 @@ m=new A.ax(m,new Float32Array(2))
 m.ac(n)
 m.O()
 n=A.aB()
-o=new A.N8(new A.aJ2(l),i,!0,B.fF,!1,$,o,0,k,n,m,B.h,k,0)
+o=new A.N8(new A.aJ2(l),i,!0,B.fG,!1,$,o,0,k,n,m,B.h,k,0)
 o.aE(k,k,k)
 o.aH(k,1.5707963267948966,k,k,0,k,k,k,p)
 o.ze(k,1.5707963267948966,k,k,k,k,0,q,k,k,k,k,i)
@@ -64142,12 +64142,12 @@ s.jS()
 return!0},
 Ym(a,b){b.$1(new A.aiK(this,a))},
 a5W(a,b){var s,r,q,p,o,n,m=A.a([],t.p)
-for(s=t.cn,r=this.a,q=$.VG.a,p=0;p<3;++p){o=B.fJ[p]
+for(s=t.cn,r=this.a,q=$.VG.a,p=0;p<3;++p){o=B.fK[p]
 n=$.VG.b
 if(n===$.VG)A.u(A.kA(q))
 n=n.a.j(0,o)
 n.toString
-m.push(A.GQ(a,r,o,B.fJ,b,n,o.c,s))}return m},
+m.push(A.GQ(a,r,o,B.fK,b,n,o.c,s))}return m},
 aG9(a){return this.a5W(a,32)},
 a1O(a,b){var s=this.b,r=t.y
 return A.a([A.GQ(a,s,!1,B.iD,b,null,"Main Deck",r),A.GQ(a,s,!0,B.iD,b,$.bea.aa(),"Fables Deck",r)],t.p)},
@@ -65134,7 +65134,7 @@ return s==null?null:this.gYz().$1(s)},
 gkv(){var s=this,r=s.at
 return r==null?s.at=A.VL(s.gS0(),s.f):r},
 grI(){var s,r,q,p=this,o=p.as
-if(o==null)return B.fI
+if(o==null)return B.fJ
 s=p.gi_().b
 r=p.gkv()
 q=s.j(0,r)
@@ -65464,7 +65464,7 @@ case 7:g=A.awn(a)
 if(g==null){s=1
 break}s=9
 return A.q(p.hu(),$async$k8)
-case 9:f=o.$1(g.gc9())?A.bAD(g,c.a):B.fI
+case 9:f=o.$1(g.gc9())?A.bAD(g,c.a):B.fJ
 i=f.length
 e=i>1&&i<=c.a
 if(e)c.a-=i
@@ -69200,8 +69200,8 @@ break A}if(f.b&&this.a.ga0().e!==B.bJ)throw A.d("Only an equipment transfers.")
 o=a.c.a
 if(new A.ajK().$1(B.b.gR(o.split(""))))throw A.d("Must be capitalized")
 if(!B.b.b2(A.a([".",'"',"]_"],t.s),B.c.gaye(o)))throw A.d("Must be punctuated")
-s=A.E(B.fE,t.dN)
-B.b.q(s,B.fN)
+s=A.E(B.fF,t.dN)
+B.b.q(s,B.fD)
 for(p=s.length,n=0;n<s.length;s.length===p||(0,A.e)(s),++n){m=s[n].gaF().toLowerCase()
 l="[^a-zA-Z]"+m
 k=A.aF(l+"[^a-zA-Z]",!0,!1,!1)
@@ -73519,7 +73519,7 @@ $S:52}
 A.bb.prototype={
 gpl(){var s=this.c
 s=s==null?null:s.e
-return s==null?B.fH:s},
+return s==null?B.fI:s},
 Qk(a){return this.a.a0H(a)},
 qC(a){var s=B.b.iU(this.rN(),new A.aMV(a))
 return s<0?null:this.Qk(s)},
@@ -73768,7 +73768,7 @@ break
 case 1:return A.y(q,r)}})
 return A.z($async$oc,r)}}
 A.axq.prototype={
-$1(a){return A.I(["label","Match","extensions",A.a1u(B.fK),"mimeTypes",null,"uniformTypeIdentifiers",null,"webWildCards",null,"macUTIs",null],t.N,t.z)},
+$1(a){return A.I(["label","Match","extensions",A.a1u(B.fL),"mimeTypes",null,"uniformTypeIdentifiers",null,"webWildCards",null,"macUTIs",null],t.N,t.z)},
 $S:463}
 A.ar0.prototype={}
 A.ER.prototype={}
@@ -74876,7 +74876,7 @@ if(n==null)if(q==null){m=this.ey()
 q=m==null?null:m.Cu$
 if(q==null)q=$.oc()
 n=q}else n=q
-n.Oh(o)}this.xo$=B.fF}}
+n.Oh(o)}this.xo$=B.fG}}
 A.Km.prototype={}
 A.ai.prototype={
 aH(a,b,c,d,e,f,g,h,i){var s,r=this,q=r.dx
@@ -89257,11 +89257,11 @@ ahV(a,b){var s,r,q,p
 if(a===b)return B.NP
 s=A.a([],t.QP)
 if(a==null)s.push(b)
-else{r=B.b.da(B.fL,a)
-q=B.b.da(B.fL,b)
-if(b===B.d6){for(p=r+1;p<5;++p)s.push(B.fL[p])
-s.push(B.d6)}else if(r>q)for(p=q;p<r;++p)B.b.eE(s,0,B.fL[p])
-else for(p=r+1;p<=q;++p)s.push(B.fL[p])}return s},
+else{r=B.b.da(B.fM,a)
+q=B.b.da(B.fM,b)
+if(b===B.d6){for(p=r+1;p<5;++p)s.push(B.fM[p])
+s.push(B.d6)}else if(r>q)for(p=q;p<r;++p)B.b.eE(s,0,B.fM[p])
+else for(p=r+1;p<=q;++p)s.push(B.fM[p])}return s},
 HF(a){return this.aix(a)},
 aix(a){var s=0,r=A.A(t.H),q,p=this,o
 var $async$HF=A.B(function(b,c){if(b===1)return A.x(c,r)
@@ -113400,8 +113400,8 @@ B.FM=new A.ad5()
 B.a3H=new A.ahX(0,"pixel")
 B.Er=new A.agb()
 B.Mp=s([A.bO7()],t.R)
-B.a0D=new A.fe("When at the end of each turn: you can [Transform] [this].",B.Er,!0,B.u,B.Mp,B.H,B.z,null,null,!1)
-B.FN=new A.wC(B.a0D)
+B.a0E=new A.fe("When at the end of each turn: you can [Transform] [this].",B.Er,!0,B.u,B.Mp,B.H,B.z,null,null,!1)
+B.FN=new A.wC(B.a0E)
 B.FO=new A.wC(B.dJ)
 B.rl=s([A.b0Y()],t.R)
 B.h7=new A.Ky("Pray",!1,null,B.a6,"[Pray].",B.u,B.rl,B.H,B.z,null,null,!1)
@@ -113413,7 +113413,7 @@ B.GG=new A.aW(1,0.8470588235294118,0.8470588235294118,0.8705882352941177,B.v)
 B.xH=new A.cX(B.GG)
 B.cj=new A.tx(B.xJ,B.xH,0,"standard")
 B.pb=new A.tx(B.xH,B.xJ,1,"fabled")
-B.a3V=s(["Creatures from your opponent _can_ bless your cards.",'Two creatures can "bless" each other if they both have mana and the appropriate arrows.','Cards are considered to be Blessed if they satisfy the condition even if they do not have a "Blessed" effect.'],t.s)
+B.a3U=s(["Creatures from your opponent _can_ bless your cards.",'Two creatures can "bless" each other if they both have mana and the appropriate arrows.','Cards are considered to be Blessed if they satisfy the condition even if they do not have a "Blessed" effect.'],t.s)
 B.ck=new A.df("Blessed","BLS",'A card is "Blessed" while a creature with at least 1 mana connects to it. The "Blessed" effect is active while the card is "Blessed".',null,!1,B.R,6,"blessed")
 B.V2=new A.cR("      The Fey are a short, nature-dwelling, gnome-like people of slim, multi-colored, horned bodies that\n      transform into animals and beasts, while being adepts of nature-based magic.\n\n      They inhabit the woods down south, and exactly how deep into the forest they venture is unknown, though there is\n      definitely a limit, as the deeper one goes the denser and more dangerous it becomes.\n\n      Fey cards mostly access the Fables Deck via the Transform/Transformed mechanic, but they still have a powerful\n      Scroll, monument and boss that are summoned via other costs. On the Main Deck, they have access to a variety of\n      [[Scroll | Scrolls]] that double down as both powerful one-of effects or sources of [[Hidden Sacrifice]]. They are\n      all about movement and having to clean up their spent scrolls via sac outlets.\n      ",!0)
 B.Q=new A.dT("Fey","The Fey",B.V2,1,"fey")
@@ -113560,10 +113560,10 @@ B.nv=new A.vg(B.Q7,"Target empty conquered creature zone")
 B.pw=new A.T6("Conscript",!1,null,B.a6,"[Conscript].",B.u,B.Mi,B.H,B.nv,null,null,!1)
 B.kn=new A.tF(B.bI,3)
 B.Hc=new A.tH(null)
-B.fG=s([],t.fq)
+B.fH=s([],t.fq)
 B.Vb=new A.Kz(B.dV)
 B.KG=s([B.Vb],t.gx)
-B.Hf=new A.fM("The mana on [this] cannot be consumed by means other than its own effects.",B.fG,B.KG,null,!1)
+B.Hf=new A.fM("The mana on [this] cannot be consumed by means other than its own effects.",B.fH,B.KG,null,!1)
 B.EL=new A.ID()
 B.He=new A.mD(B.dV,B.EL)
 B.KD=s([B.He],t.fq)
@@ -113571,17 +113571,17 @@ B.by=s([],t.gx)
 B.Hg=new A.fM("[this] gets +1 [Might] for each mana on it.",B.KD,B.by,null,!1)
 B.FT=new A.GO(B.hG)
 B.LS=s([B.FT],t.gx)
-B.Hh=new A.fM("If mana on a card would be lost due to it being [[Destroy | destroyed]], move that mana to [this] instead.",B.fG,B.LS,null,!1)
+B.Hh=new A.fM("If mana on a card would be lost due to it being [[Destroy | destroyed]], move that mana to [this] instead.",B.fH,B.LS,null,!1)
 B.EQ=new A.IZ()
 B.Hd=new A.mD(B.aP,B.EQ)
 B.MQ=s([B.Hd],t.fq)
 B.Hi=new A.fM("You can see cards [this] connects to.",B.MQ,B.by,null,!1)
 B.XY=new A.LG(B.dV)
 B.LB=s([B.XY],t.gx)
-B.Hj=new A.fM('You can use mana on [this] to pay for "non-any" mana costs.',B.fG,B.LB,null,!1)
+B.Hj=new A.fM('You can use mana on [this] to pay for "non-any" mana costs.',B.fH,B.LB,null,!1)
 B.WI=new A.yM(B.dV)
 B.K9=s([B.WI],t.gx)
-B.Hk=new A.fM("Can only target a creature for a [Strike] if that creature has fought with [this] before.",B.fG,B.K9,null,!1)
+B.Hk=new A.fM("Can only target a creature for a [Strike] if that creature has fought with [this] before.",B.fH,B.K9,null,!1)
 B.ko=new A.os(!1)
 B.kp=new A.os(!0)
 B.ep=s([],t.ji)
@@ -114181,14 +114181,40 @@ B.FR=new A.AS(1,"full")
 B.FS=new A.AS(2,"chromium")
 B.LI=s([B.FQ,B.FR,B.FS],A.a0("l<AS>"))
 B.LK=s(["iteration","shuffledDeck","currentHand","setAsideCards","done"],t.s)
+B.a43=new A.cR("      Rotate [this] (in place) to a different orientation (any of the four 90-degree rotations).\n\n      This action does not involve moving to a different zone; the card stays in place and only changes its facing.\n      ",!0)
+B.pH=new A.dm("Reorient","Rotate [this] (in place) to a different orientation.",null,!1,null,0,"reorient")
+B.a47=new A.cR('      Target a different empty, conquered creature zone you control: move [this] to it, and then, optionally, rotate it\n      to a different orientation.\n\n      The destination zone must be a different zone from the one the creature is currently in, and must be targeted\n      beforehand, but the final rotation can be chosen at resolution.\n\n      A card can "jump over" other cards like a chess Knight to move; but it cannot move to an occupied zone.\n      ',!0)
+B.pL=new A.dm("March","Move to target empty, [[Conquered | conquered]] creature zone you control, rotating to desired orientation.",null,!1,null,1,"march")
+B.a48=new A.cR("      Select an empty creature zone you control, conquered or not: move [this] to it, and then, optionally,\n      rotate it to a different orientation.\n\n      As with [[March]], the destination must be selected beforehand, and the final rotation can be decided at\n      resolution.\n      ",!0)
+B.a3T=s(["A card that can [Explore] still must be summoned or set to a conquered zone.","An unconquered zone with a card in it is still considered unconquered.","A card can be targeted by effects or actions regardless of the conquest status of its zone."],t.s)
+B.Ib=new A.dm("Explore","Move to selected empty creature zone you control (including unconquered), rotating to desired orientation.",null,!1,null,2,"explore")
+B.Ia=new A.dm("Burst","Deal 1 damage to all connected face-up creatures.",null,!1,null,4,"burst")
+B.a3S=s(["This action is only available for equipments.","See [[Equipment]] for a full explanation of this action."],t.s)
+B.I8=new A.dm("Equip","Attach [this] to target creature.",null,!1,null,5,"equip")
+B.a3Y=s(["The Creature Token must always be face-up (you can choose the orientation).","If the zone is no longer empty when this effect resolves: it fizzles."],t.s)
+B.I6=new A.dm("Conscript","Summon a [[Creature Token]] to target empty conquered creature zone.",null,!1,null,6,"conscript")
+B.a40=s(["You _can_ switch them.","You _can_ re-organize face-down artifacts. This action does _not_ target."],t.s)
+B.I9=new A.dm("Maneuver","Re-organize any number of connected artifacts you control into any number of your connected artifact zones you own.",null,!1,B.ic,8,"maneuver")
+B.a3V=s(["Only when [this] is targeted. This effect is not relevant to Active Blocking.","If you choose to fade, the [Strike] becomes a direct attack and cannot be blocked by any other creature."],t.s)
+B.a3D=new A.RP()
+B.pJ=new A.dm("Fading","When [this] is targeted for a [Strike]: you can choose not to block.",null,!0,null,9,"fading")
+B.pM=new A.dm("Re-target","When this card is declared as a target; you can instead choose a different valid target for that effect.",null,!1,B.ic,10,"reTarget")
+B.a3Z=s(["[this] is not considered to have been summoned or flipped.",'Do not trigger "When summoned" or other "When flipped" effects for [this]',"Do not collect mana for the summon of [this].","Flip, summon and resolve any associated effects of the selected replacement."],t.s)
+B.pK=new A.dm("Shadowwalker","You can select another face-down creature you control; flip this back face-down and switch their positions. You cannot activate more than one Shadowwalker effect per chain.",null,!1,B.q9,11,"shadowwalker")
+B.I5=new A.dm("Swap","[[Shift]] [this] to the zone of target face-up card of the same type you control.",null,!1,null,12,"swap")
+B.Ic=new A.dm("Sidestep","Move a card to an empty adjacent zone (either conquered or unconquered), rotating to desired orientation.","Move to an empty adjacent zone.",!0,null,13,"sidestep")
+B.I4=new A.dm("Cleanse","Clear all conditions from a card.","Clear all conditions.",!0,null,14,"cleanse")
+B.a3Q=s(["As with any triggers, this happens at [[Spell Speed | Fast Speed]], regardless of phase or turn.","This does not count as your one [[Fabled]] summon during [[Deployment Phase | Deployment]]."],t.s)
+B.I7=new A.dm("Transform",'When the transform condition is met, you must immediately resolve: "Sac [this]: you can summon from your [[Fables Deck]] a [Transformed] creature."',null,!1,B.Q,15,"transform")
+B.fD=s([B.pH,B.pL,B.Ib,B.kF,B.Ia,B.I8,B.I6,B.pI,B.I9,B.pJ,B.pM,B.pK,B.I5,B.Ic,B.I4,B.I7],A.a0("l<dm>"))
 B.LL=s(["player","creatureBoardCardId","connectedArtifactZones"],t.s)
 B.LN=s(["entry","attackerBoardCardId","blockerBoardCardId"],t.s)
-B.fK=s(["json"],t.s)
+B.fL=s(["json"],t.s)
 B.Fz=new A.ER()
 B.LP=s([B.Fz],A.a0("l<ER>"))
 B.BL=new A.hf(1,1,0,B.e3)
 B.LQ=s([B.BL],t.a)
-B.fD=s([B.b9,B.dU,B.cL],A.a0("l<iq>"))
+B.fE=s([B.b9,B.dU,B.cL],A.a0("l<iq>"))
 B.a_Y=new A.X(", Evasive: it cannot be blocked")
 B.LU=s([B.a_Y],t.T)
 B.LV=s(["playerState","deck","fablesDeck","hand","grave","tokenDepot","monument","creatures","artifacts"],t.s)
@@ -114221,9 +114247,8 @@ B.Ms=s(["player","by","amount","candidates","chosen"],t.s)
 B.XJ=new A.kV(B.Y)
 B.Mt=s([B.XJ],t.w)
 B.Mu=s(["player","sourceBoardCardId","candidates"],t.s)
-B.a3Q=s(["As with any triggers, this happens at [[Spell Speed | Fast Speed]], regardless of phase or turn.","This does not count as your one [[Fabled]] summon during [[Deployment Phase | Deployment]]."],t.s)
 B.pc=new A.e2("Transformed",null,"Can only be summoned using a [Transform] effect.",!1,B.Q,3,"transformed")
-B.fE=s([B.ke,B.cQ,B.kf,B.pc,B.fb],t.wQ)
+B.fF=s([B.ke,B.cQ,B.kf,B.pc,B.fb],t.wQ)
 B.Mv=s(["answer"],t.s)
 B.Mw=s(["asker","question"],t.s)
 B.lE=s(["assignments"],t.s)
@@ -114291,7 +114316,7 @@ B.r7=s([],t.r1)
 B.r8=s([],t.IL)
 B.r6=s([],t.yo)
 B.r9=s([],t.Xc)
-B.fH=s([],t.o)
+B.fI=s([],t.o)
 B.NJ=s([],t.jK)
 B.NI=s([],t.I5)
 B.Nu=s([],A.a0("l<ty>"))
@@ -114307,7 +114332,7 @@ B.f=s([],t.w)
 B.Nq=s([],t.pv)
 B.b5=s([],t.J)
 B.Ns=s([],t.qg)
-B.fF=s([],t.jm)
+B.fG=s([],t.jm)
 B.lL=s([],t.L3)
 B.Nh=s([],t.fJ)
 B.No=s([],t.xB)
@@ -114317,9 +114342,9 @@ B.r3=s([],t.Mc)
 B.NA=s([],t.eT)
 B.cs=s([],t.j9)
 B.lN=s([],t.ov)
-B.fI=s([],t.n_)
+B.fJ=s([],t.n_)
 B.r2=s([],t.dO)
-B.a3X=s([],t.tc)
+B.a3W=s([],t.tc)
 B.Nl=s([],t._)
 B.iB=s([],t.jl)
 B.NC=s([],t.eZ)
@@ -114345,7 +114370,7 @@ B.NX=s([],t.Lx)
 B.Ni=s([],t.AS)
 B.Nr=s([],t.Ag)
 B.Ny=s([],t.kw)
-B.a3Y=s([],t.p)
+B.a3X=s([],t.p)
 B.af=s([],t.iq)
 B.Nf=s([],A.a0("l<iU>"))
 B.NK=s([],t.nv)
@@ -114397,7 +114422,7 @@ B.Oo=s(["fromPlayer","player","idx"],t.s)
 B.Op=s(["fromPlayer","source"],t.s)
 B.Oq=s(["fromPlayer","zone","conquer"],t.s)
 B.Or=s(["from","to"],t.s)
-B.fJ=s([B.n,B.K,B.aS],t.Nb)
+B.fK=s([B.n,B.K,B.aS],t.Nb)
 B.h9=new A.hH(null)
 B.Os=s([B.k9,B.o2,B.h9],A.a0("l<iO>"))
 B.rh=s(["S","M","T","W","T","F","S"],t.s)
@@ -114442,7 +114467,7 @@ B.h5=new A.uG(4,"tokenDepot")
 B.UB=new A.bH(B.dD,null,null,B.h5,15,"tokenDepot")
 B.iF=s([B.Uv,B.UC,B.Us,B.Uy,B.Uu,B.Uw,B.UA,B.Uz,B.Ux,B.Ut,B.j7,B.j8,B.mB,B.mA,B.mz,B.UB],A.a0("l<bH>"))
 B.OW=s(["message","events"],t.s)
-B.fL=s([B.d6,B.cd,B.hC,B.hD,B.hE],t.QP)
+B.fM=s([B.d6,B.cd,B.hC,B.hD,B.hE],t.QP)
 B.rj=s([B.hn],t.eR)
 B.lS=s([B.eE,B.aC,B.b0,B.dC,B.h5],t.f2)
 B.OX=s(["nextPhase","advancer"],t.s)
@@ -114458,7 +114483,7 @@ B.lT=s(["placeId"],t.s)
 B.P6=s(["placeId","conquered","card"],t.s)
 B.rk=s(["placeId","orientation"],t.s)
 B.P7=s(["placeId","state"],t.s)
-B.fM=s(["player"],t.s)
+B.fN=s(["player"],t.s)
 B.P8=s(["playerId","type","cards"],t.s)
 B.P9=s(["playerId","type","idx"],t.s)
 B.Pa=s(["playerStates"],t.s)
@@ -114510,31 +114535,6 @@ B.mj=new A.kE(6,"scrollLockModifier")
 B.mk=new A.kE(7,"functionModifier")
 B.xz=new A.kE(8,"symbolModifier")
 B.rm=s([B.eu,B.ev,B.ew,B.ex,B.mh,B.mi,B.mj,B.mk,B.xz],A.a0("l<kE>"))
-B.a43=new A.cR("      Rotate [this] (in place) to a different orientation (any of the four 90-degree rotations).\n\n      This action does not involve moving to a different zone; the card stays in place and only changes its facing.\n      ",!0)
-B.pH=new A.dm("Reorient","Rotate [this] (in place) to a different orientation.",null,!1,null,0,"reorient")
-B.a47=new A.cR('      Target a different empty, conquered creature zone you control: move [this] to it, and then, optionally, rotate it\n      to a different orientation.\n\n      The destination zone must be a different zone from the one the creature is currently in, and must be targeted\n      beforehand, but the final rotation can be chosen at resolution.\n\n      A card can "jump over" other cards like a chess Knight to move; but it cannot move to an occupied zone.\n      ',!0)
-B.pK=new A.dm("March","Move to target empty, [[Conquered | conquered]] creature zone you control, rotating to desired orientation.",null,!1,null,1,"march")
-B.a48=new A.cR("      Select an empty creature zone you control, conquered or not: move [this] to it, and then, optionally,\n      rotate it to a different orientation.\n\n      As with [[March]], the destination must be selected beforehand, and the final rotation can be decided at\n      resolution.\n      ",!0)
-B.a3U=s(["A card that can [Explore] still must be summoned or set to a conquered zone.","An unconquered zone with a card in it is still considered unconquered.","A card can be targeted by effects or actions regardless of the conquest status of its zone."],t.s)
-B.Ib=new A.dm("Explore","Move to selected empty creature zone you control (including unconquered), rotating to desired orientation.",null,!1,null,2,"explore")
-B.Ia=new A.dm("Burst","Deal 1 damage to all connected face-up creatures.",null,!1,null,4,"burst")
-B.a3T=s(["This action is only available for equipments.","See [[Equipment]] for a full explanation of this action."],t.s)
-B.I8=new A.dm("Equip","Attach [this] to target creature.",null,!1,null,5,"equip")
-B.a3Z=s(["The Creature Token must always be face-up (you can choose the orientation).","If the zone is no longer empty when this effect resolves: it fizzles."],t.s)
-B.I6=new A.dm("Conscript","Summon a [[Creature Token]] to target empty conquered creature zone.",null,!1,null,6,"conscript")
-B.a40=s(["You _can_ switch them.","You _can_ re-organize face-down artifacts. This action does _not_ target."],t.s)
-B.I9=new A.dm("Maneuver","Re-organize any number of connected artifacts you control into any number of your connected artifact zones you own.",null,!1,B.ic,8,"maneuver")
-B.a3W=s(["Only when [this] is targeted. This effect is not relevant to Active Blocking.","If you choose to fade, the [Strike] becomes a direct attack and cannot be blocked by any other creature."],t.s)
-B.a3D=new A.RP()
-B.pJ=new A.dm("Fading","When [this] is targeted for a [Strike]: you can choose not to block.",null,!0,null,9,"fading")
-B.pM=new A.dm("Re-target","When this card is declared as a target; you can instead choose a different valid target for that effect.",null,!1,B.ic,10,"reTarget")
-B.a3S=s(["[this] is not considered to have been summoned or flipped.",'Do not trigger "When summoned" or other "When flipped" effects for [this]',"Do not collect mana for the summon of [this].","Flip, summon and resolve any associated effects of the chosen replacement."],t.s)
-B.pL=new A.dm("Shadowwalker","You can choose another face-down creature you control; flip this back face-down and switch their positions. You cannot activate more than one Shadowwalker effect per chain.",null,!1,B.q9,11,"shadowwalker")
-B.I5=new A.dm("Swap","[[Shift]] [this] to the zone of target face-up card of the same type you control.",null,!1,null,12,"swap")
-B.Ic=new A.dm("Sidestep","Move a card to an empty adjacent zone (either conquered or unconquered), rotating to desired orientation.","Move to an empty adjacent zone.",!0,null,13,"sidestep")
-B.I4=new A.dm("Cleanse","Clear all conditions from a card.","Clear all conditions.",!0,null,14,"cleanse")
-B.I7=new A.dm("Transform",'When the transform condition is met, you must immediately resolve: "Sac [this]: you can summon from your [[Fables Deck]] a [Transformed] creature."',null,!1,B.Q,15,"transform")
-B.fN=s([B.pH,B.pK,B.Ib,B.kF,B.Ia,B.I8,B.I6,B.pI,B.I9,B.pJ,B.pM,B.pL,B.I5,B.Ic,B.I4,B.I7],A.a0("l<dm>"))
 B.PM=s(["1st quarter","2nd quarter","3rd quarter","4th quarter"],t.s)
 B.PN=s(["takesIt"],t.s)
 B.PO=s(["term","duration","source"],t.s)
@@ -115919,12 +115919,12 @@ B.eJ=new A.LA(0,"none")
 B.C5=new A.LA(1,"valid")
 B.C6=new A.LA(2,"invalid")
 B.n1=new A.f1([B.bU,B.iZ,B.mq],A.a0("f1<qX>"))
+B.XK=new A.f1([B.pL,B.pH,B.kF,B.pJ,B.pK,B.pM],A.a0("f1<dm>"))
 B.SP={"canvaskit.js":0}
-B.XK=new A.dR(B.SP,1,t.fF)
+B.XL=new A.dR(B.SP,1,t.fF)
 B.Ca=new A.f1([B.c9,B.b7,B.am,B.aD,B.b8],t.Lu)
 B.T3={click:0,keyup:1,keydown:2,mouseup:3,mousedown:4,pointerdown:5,pointerup:6}
-B.XL=new A.dR(B.T3,7,t.fF)
-B.XM=new A.f1([B.pK,B.pH,B.kF,B.pJ,B.pL,B.pM],A.a0("f1<dm>"))
+B.XM=new A.dR(B.T3,7,t.fF)
 B.bY=new A.px(0,"android")
 B.au=new A.px(2,"iOS")
 B.CN=new A.px(1,"fuchsia")
@@ -116284,14 +116284,14 @@ B.a0x=new A.Ew(0,"closedLoop")
 B.a0y=new A.Ew(1,"leaveFlutterView")
 B.a0z=new A.Ew(2,"parentScope")
 B.Dh=new A.Ew(3,"stop")
-B.FK=new A.aZz()
-B.M6=s([A.bQf()],t.R)
-B.a0B=new A.fe("When a creature blocks [this]: that creature is [Prone].",B.FK,!1,B.u,B.M6,B.H,B.z,null,null,!1)
-B.LT=s([A.bQz()],t.R)
-B.a0C=new A.fe("When summoned: deal 2 damage to all connected face-up creatures and collect 2 mana on all connected face-up artifacts.",B.aH,!1,B.u,B.LT,B.H,B.z,null,null,!1)
 B.FL=new A.aZA()
 B.M0=s([A.bPF()],t.R)
-B.a0E=new A.fe("When [this] declares a [Strike] against a creature: choose an attachment on it and [[Destroy | destroy]] it.",B.FL,!1,B.u,B.M0,B.H,B.z,null,null,!1)
+B.a0B=new A.fe("When [this] declares a [Strike] against target creature: select an attachment on target and [[Destroy | destroy]] it.",B.FL,!1,B.u,B.M0,B.H,B.z,null,null,!1)
+B.FK=new A.aZz()
+B.M6=s([A.bQf()],t.R)
+B.a0C=new A.fe("When a creature blocks [this]: that creature is [Prone].",B.FK,!1,B.u,B.M6,B.H,B.z,null,null,!1)
+B.LT=s([A.bQz()],t.R)
+B.a0D=new A.fe("When summoned: deal 2 damage to all connected face-up creatures and collect 2 mana on all connected face-up artifacts.",B.aH,!1,B.u,B.LT,B.H,B.z,null,null,!1)
 B.ar=new A.MH(1,"isTrue")
 B.hr=new A.MH(2,"isFalse")
 B.NV=s([],t.eJ)
@@ -117003,7 +117003,7 @@ s($,"bSX","bpo",()=>$.b8e()-$.b1q())
 s($,"bSW","bpn",()=>$.b8e()-10)
 s($,"bT6","b8g",()=>$.de().be(new A.awO()))
 s($,"bQY","boi",()=>$.de().be(new A.ahl()))
-s($,"bVz","bqM",()=>A.aqv(B.fJ,new A.b_6(),t.cn,t.Q2))
+s($,"bVz","bqM",()=>A.aqv(B.fK,new A.b_6(),t.cn,t.Q2))
 s($,"bVH","bqS",()=>$.bpz().aT())
 s($,"bVX","br_",()=>A.cL(B.j2.a0Y(0.3),B.bE).aT())
 s($,"bVY","br0",()=>A.cL(B.bi,B.bE).aT())
@@ -117105,8 +117105,8 @@ s($,"bUk","tj",()=>A.aJT(B.bI))
 s($,"bUn","b8B",()=>A.b5S(B.hG.gpJ().gnK(),"Select a face-up creature"))
 s($,"bRI","b80",()=>A.buK(B.Nu))
 s($,"bQP","b7R",()=>A.bta(A.a([A.bur(B.KA)],t.Wx)))
-s($,"bRh","b7Y",()=>{var q=null,p=A.bzy(),o=A.byA(),n=A.bv_(),m=A.dP(!1,B.R,A.bx("noble_squire"),"Noble Squire",B.bL,B.n),l=t.F,k=A.a([B.eb,A.Bk(B.fG,A.a([new A.Hx(B.aP.gpJ().gnK())],t.gx),"If a connected creature would take damage, [this] can take that damage instead."),A.eD(q,q,B.H,B.u,"Bash",!1,B.Mk,$.b8A(),"Deal 1 damage to [this]; then, [[Destroy | destroy]] target artifact.",!1)],l),j=A.dP(!1,B.R,A.bx("crafty_diplomat"),"Crafty Diplomat",B.bL,B.n),i=$.tj(),h=A.a([B.eb,A.eD(q,q,B.dq,B.u,"Inspire",!0,B.M5,i,"Consume 1 mana: until end of turn, target is [Inspired] but cannot [Strike].",!1)],l),g=A.bwk(),f=A.bC6(),e=A.bxb(),d=A.dP(!1,B.R,A.bx("paladin_of_hope"),"Paladin of Hope",B.bL,B.n),c=A.a([B.Zd,B.h7,B.IM],l),b=A.dP(!1,B.R,A.bx("erratic_street_vandal"),"Erratic Street Vandal",B.bL,B.n),a=t.fq,a0=A.a([B.qx,B.dJ.a_T(A.bcC(B.ck)),A.Bk(A.a([A.Bj(B.dV.hs(0,A.bOh()),B.ql),A.Bj(B.ce.hs(0,A.bOg()),B.Iy)],a),B.by,"While [this] [Strike | Strikes] a creature: [this] gets +1 [Might] and the blocker gets -1 [Might].")],l),a1=A.dP(!1,B.R,A.bx("telur_emissary"),"Telur Emissary",B.Gw,B.n),a2=A.a([B.RD,B.eb,B.Jc],l),a3=A.dP(!1,B.R,A.bx("valiant_horse"),"Valiant Horse",B.fg,B.n),a4=A.a([B.me,A.Bk(A.a([A.Bj(B.aP.gpJ().gnK(),B.FO)],a),B.by,"Connected creatures can [Strike].")],l),a5=A.bzn(),a6=A.bGz(),a7=A.dP(!1,B.R,A.bx("sacred_texts"),"Sacred Texts",q,B.K),a8=A.a([B.Hf,A.eD(B.HY,A.bPU(),B.H,B.u,"Indoctrinate",!0,B.Mo,i,"Move 1 mana from [this] to target or vice-versa.",!1)],l),a9=A.byF(),b0=A.bzK(),b1=A.dP(!1,B.R,A.bx("scroll_of_erasure"),"Scroll of Erasure",B.bK,B.K),b2=A.a([A.ev(q,B.aH,q,!1,B.M3,i,"When summoned: [Cleanse] and remove all damage, mana and attachments from target. It can act again during this event if it had already.")],l),b3=A.dP(!1,B.R,A.bx("towering_lighthouse"),"Towering Lighthouse",q,B.aS),b4=A.a([B.io,A.Bk(A.a([A.Bj(B.ce.gpJ().gnK(),B.FP)],a),B.by,"All creatures can [Pray]."),B.ID],l),b5=A.bz8(),b6=A.dP(!0,B.R,A.bx("reckless_scion"),"Reckless Scion",B.hS,B.n),b7=$.pY()
-return A.a([p,o,n,new A.Xf(m,k),new A.Tf(j,h),g,f,e,new A.XB(d,c),new A.Uh(b,a0),new A.a0d(a1,a2),new A.a12(a3,a4),a5,a6,new A.Zt(a7,a8),a9,b0,new A.ZJ(b1,b2),new A.a0E(b3,b4),b5,new A.Yn(b6,A.a([B.Zf,B.IJ,A.eD(q,q,B.Pq,B.u,"Throw",!1,B.Mn,b7,"Sac a creature: deal 3 damage to target creature.",!1),B.Hg],l)),A.bth(),A.bF1(),A.bzE(),A.byy(),A.bHw(),new A.Sy(A.dP(!0,B.R,A.bx("church_of_the_new_covenant"),"Church of the New Covenant",q,B.aS),A.a(["This replacement effect applies to all cards on the field.",B.UR.gbc()],t.s),A.a([B.Zi,B.Hj,B.Hh],l)),new A.RI(A.dP(!0,B.R,A.bx("avatar_of_the_false_god_galadon"),"Avatar of the False God, Galadon",B.ki,B.n),A.a([B.Ze,B.lr,A.VE(B.H,"Expel",B.MP,b7,"[Burst]; then, [Sidestep] target creature."),A.Bk(A.a([A.Bj(B.ce.gpJ().gnK(),B.Et)],a),B.by,"Creatures cannot [Pray].")],l)),A.bxg(),new A.XY(A.dP(!1,B.Q,A.bx("poetic_ranger"),"Poetic Ranger",B.de,B.n),A.a([B.dJ,B.a0w,B.Hk],l)),new A.Z7(A.dP(!1,B.Q,A.bx("renowned_hunter"),"Renowned Hunter",B.de,B.n),A.a([B.a0t,B.IL],l)),A.by0(),A.bzl(),new A.Yv(A.dP(!1,B.Q,A.bx("reluctant_poacher"),"Reluctant Poacher",B.de,B.n),A.a([B.eb,B.a0v,B.IO],l)),A.bID(),new A.Yf(A.dP(!1,B.Q,A.bx("rampaging_boar"),"Rampaging Boar",B.fg,B.n),A.a([B.dJ,B.a0E],l)),A.bFF(),new A.Tg(A.dP(!1,B.Q,A.bx("cunning_fox"),"Cunning Fox",B.fg,B.n),A.a([A.ev(q,B.aH,q,!0,B.LZ,b7,"When summoned: you can deal 3 damage to target creature if it is [Prone]."),B.ot,B.qx],l)),A.bzD(),new A.Sd(A.dP(!1,B.Q,A.bx("call_of_the_wild"),"Call of the Wild",B.bK,B.K),A.a([A.ev(q,B.aH,q,!1,B.Me,A.aJT($.bom()),"When summoned: sac 2 creatures; then, if you did, [Transform] target creature with [Transform]; the transformation is [Prone].")],l)),new A.a_7(A.dP(!1,B.Q,A.bx("serenade_of_the_forest"),"Serenade of the Forest",B.bK,B.K),A.a([A.ev(q,B.aH,q,!1,B.Mb,b7,"When summoned: target creature is [Protected] until end of turn; it collects 1 mana.")],l)),A.bIx(),A.bBk(),new A.UP(A.dP(!1,B.Q,A.bx("forest_whispers"),"Forest Whispers",B.bK,B.K),A.a([A.ev(q,B.aH,q,!1,B.Mg,i,"When summoned: [Sidestep] target; then, if you did, it is [Suppressed].")],l)),new A.a15(A.dP(!1,B.Q,A.bx("verdant_surge"),"Verdant Surge",B.bK,B.K),A.a([B.a0C],l)),A.bsB(),new A.a0y(A.dP(!1,B.Q,A.bx("tiny_tree_house"),"Tiny Tree House",q,B.aS),A.a([B.io,A.eD(q,q,B.LQ,B.KF,"Prone",!1,B.Ma,$.bq2(),"Sac an artifact: selected creature is [Prone] and can [Explore].",!1)],l)),A.bFX(),new A.Te(A.dP(!0,B.Q,A.bx("council_envoy"),"Council Envoy",B.de,B.n),A.a([B.Zg,B.IN,B.IF],l)),A.bHI(),new A.a0u(A.dP(!0,B.Q,A.bx("the_mighty_bear"),"The Mighty Bear",B.hT,B.n),A.a([B.jF,B.a0B,A.eD(q,q,B.lV,B.u,"Maul",!1,B.M7,b7,"Consume any 3 mana: deal 1 damage to target creature.",!1)],l)),new A.a1v(A.dP(!0,B.Q,A.bx("zion_and_shawarma_formidable_rats"),"Zion & Shawarma, Formidable Rats",B.hT,B.n),A.a([B.jF,B.lr,B.IE,A.eD(q,q,A.a([A.bFi(1,A.baw(B.qO))],t.a),B.u,"Shred",!1,B.Mf,B.z,"Sac a connected artifact: [this] collects 2 mana.",!1)],l)),new A.a0v(A.dP(!0,B.Q,A.bx("the_soaring_eagle"),"The Soaring Eagle",B.hT,B.n),A.a([B.jF,B.IG,A.VE(B.PZ,"Drop",B.M2,b7,"Sac a card: deal 1 damage to target creature; it consumes 1 mana.")],l)),A.bIe(),new A.Tz(A.dP(!0,B.Q,A.bx("deep_forest_temple"),"Deep Forest Temple",q,B.aS),A.a([B.Za,A.Bk(A.a([A.Bj(B.ce.gpJ().bR(B.G7),B.IA)],a),B.by,"[Prone] creatures have [Unaware]."),A.Bk(A.a([A.Bj($.boS(),B.FN)],a),B.by,"[Prone] creatures with [Transform] can [Transform] at the end of each turn.")],l)),A.bBm()],A.a0("l<aV>"))})
+s($,"bRh","b7Y",()=>{var q=null,p=A.bzy(),o=A.byA(),n=A.bv_(),m=A.dP(!1,B.R,A.bx("noble_squire"),"Noble Squire",B.bL,B.n),l=t.F,k=A.a([B.eb,A.Bk(B.fH,A.a([new A.Hx(B.aP.gpJ().gnK())],t.gx),"If a connected creature would take damage, [this] can take that damage instead."),A.eD(q,q,B.H,B.u,"Bash",!1,B.Mk,$.b8A(),"Deal 1 damage to [this]; then, [[Destroy | destroy]] target artifact.",!1)],l),j=A.dP(!1,B.R,A.bx("crafty_diplomat"),"Crafty Diplomat",B.bL,B.n),i=$.tj(),h=A.a([B.eb,A.eD(q,q,B.dq,B.u,"Inspire",!0,B.M5,i,"Consume 1 mana: until end of turn, target is [Inspired] but cannot [Strike].",!1)],l),g=A.bwk(),f=A.bC6(),e=A.bxb(),d=A.dP(!1,B.R,A.bx("paladin_of_hope"),"Paladin of Hope",B.bL,B.n),c=A.a([B.Zd,B.h7,B.IM],l),b=A.dP(!1,B.R,A.bx("erratic_street_vandal"),"Erratic Street Vandal",B.bL,B.n),a=t.fq,a0=A.a([B.qx,B.dJ.a_T(A.bcC(B.ck)),A.Bk(A.a([A.Bj(B.dV.hs(0,A.bOh()),B.ql),A.Bj(B.ce.hs(0,A.bOg()),B.Iy)],a),B.by,"While [this] [Strike | Strikes] a creature: [this] gets +1 [Might] and the blocker gets -1 [Might].")],l),a1=A.dP(!1,B.R,A.bx("telur_emissary"),"Telur Emissary",B.Gw,B.n),a2=A.a([B.RD,B.eb,B.Jc],l),a3=A.dP(!1,B.R,A.bx("valiant_horse"),"Valiant Horse",B.fg,B.n),a4=A.a([B.me,A.Bk(A.a([A.Bj(B.aP.gpJ().gnK(),B.FO)],a),B.by,"Connected creatures can [Strike].")],l),a5=A.bzn(),a6=A.bGz(),a7=A.dP(!1,B.R,A.bx("sacred_texts"),"Sacred Texts",q,B.K),a8=A.a([B.Hf,A.eD(B.HY,A.bPU(),B.H,B.u,"Indoctrinate",!0,B.Mo,i,"Move 1 mana from [this] to target or vice-versa.",!1)],l),a9=A.byF(),b0=A.bzK(),b1=A.dP(!1,B.R,A.bx("scroll_of_erasure"),"Scroll of Erasure",B.bK,B.K),b2=A.a([A.ev(q,B.aH,q,!1,B.M3,i,"When summoned: [Cleanse] and remove all damage, mana and attachments from target. It can act again during this event if it had already.")],l),b3=A.dP(!1,B.R,A.bx("towering_lighthouse"),"Towering Lighthouse",q,B.aS),b4=A.a([B.io,A.Bk(A.a([A.Bj(B.ce.gpJ().gnK(),B.FP)],a),B.by,"All creatures can [Pray]."),B.ID],l),b5=A.bz8(),b6=A.dP(!0,B.R,A.bx("reckless_scion"),"Reckless Scion",B.hS,B.n),b7=$.pY()
+return A.a([p,o,n,new A.Xf(m,k),new A.Tf(j,h),g,f,e,new A.XB(d,c),new A.Uh(b,a0),new A.a0d(a1,a2),new A.a12(a3,a4),a5,a6,new A.Zt(a7,a8),a9,b0,new A.ZJ(b1,b2),new A.a0E(b3,b4),b5,new A.Yn(b6,A.a([B.Zf,B.IJ,A.eD(q,q,B.Pq,B.u,"Throw",!1,B.Mn,b7,"Sac a creature: deal 3 damage to target creature.",!1),B.Hg],l)),A.bth(),A.bF1(),A.bzE(),A.byy(),A.bHw(),new A.Sy(A.dP(!0,B.R,A.bx("church_of_the_new_covenant"),"Church of the New Covenant",q,B.aS),A.a(["This replacement effect applies to all cards on the field.",B.UR.gbc()],t.s),A.a([B.Zi,B.Hj,B.Hh],l)),new A.RI(A.dP(!0,B.R,A.bx("avatar_of_the_false_god_galadon"),"Avatar of the False God, Galadon",B.ki,B.n),A.a([B.Ze,B.lr,A.VE(B.H,"Expel",B.MP,b7,"[Burst]; then, [Sidestep] target creature."),A.Bk(A.a([A.Bj(B.ce.gpJ().gnK(),B.Et)],a),B.by,"Creatures cannot [Pray].")],l)),A.bxg(),new A.XY(A.dP(!1,B.Q,A.bx("poetic_ranger"),"Poetic Ranger",B.de,B.n),A.a([B.dJ,B.a0w,B.Hk],l)),new A.Z7(A.dP(!1,B.Q,A.bx("renowned_hunter"),"Renowned Hunter",B.de,B.n),A.a([B.a0t,B.IL],l)),A.by0(),A.bzl(),new A.Yv(A.dP(!1,B.Q,A.bx("reluctant_poacher"),"Reluctant Poacher",B.de,B.n),A.a([B.eb,B.a0v,B.IO],l)),A.bID(),new A.Yf(A.dP(!1,B.Q,A.bx("rampaging_boar"),"Rampaging Boar",B.fg,B.n),A.a([B.dJ,B.a0B],l)),A.bFF(),new A.Tg(A.dP(!1,B.Q,A.bx("cunning_fox"),"Cunning Fox",B.fg,B.n),A.a([A.ev(q,B.aH,q,!0,B.LZ,b7,"When summoned: you can deal 3 damage to target creature if it is [Prone]."),B.ot,B.qx],l)),A.bzD(),new A.Sd(A.dP(!1,B.Q,A.bx("call_of_the_wild"),"Call of the Wild",B.bK,B.K),A.a([A.ev(q,B.aH,q,!1,B.Me,A.aJT($.bom()),"When summoned: sac 2 creatures; then, if you did, [Transform] target creature with [Transform]; the transformation is [Prone].")],l)),new A.a_7(A.dP(!1,B.Q,A.bx("serenade_of_the_forest"),"Serenade of the Forest",B.bK,B.K),A.a([A.ev(q,B.aH,q,!1,B.Mb,b7,"When summoned: target creature is [Protected] until end of turn; it collects 1 mana.")],l)),A.bIx(),A.bBk(),new A.UP(A.dP(!1,B.Q,A.bx("forest_whispers"),"Forest Whispers",B.bK,B.K),A.a([A.ev(q,B.aH,q,!1,B.Mg,i,"When summoned: [Sidestep] target; then, if you did, it is [Suppressed].")],l)),new A.a15(A.dP(!1,B.Q,A.bx("verdant_surge"),"Verdant Surge",B.bK,B.K),A.a([B.a0D],l)),A.bsB(),new A.a0y(A.dP(!1,B.Q,A.bx("tiny_tree_house"),"Tiny Tree House",q,B.aS),A.a([B.io,A.eD(q,q,B.LQ,B.KF,"Prone",!1,B.Ma,$.bq2(),"Sac an artifact: selected creature is [Prone] and can [Explore].",!1)],l)),A.bFX(),new A.Te(A.dP(!0,B.Q,A.bx("council_envoy"),"Council Envoy",B.de,B.n),A.a([B.Zg,B.IN,B.IF],l)),A.bHI(),new A.a0u(A.dP(!0,B.Q,A.bx("the_mighty_bear"),"The Mighty Bear",B.hT,B.n),A.a([B.jF,B.a0C,A.eD(q,q,B.lV,B.u,"Maul",!1,B.M7,b7,"Consume any 3 mana: deal 1 damage to target creature.",!1)],l)),new A.a1v(A.dP(!0,B.Q,A.bx("zion_and_shawarma_formidable_rats"),"Zion & Shawarma, Formidable Rats",B.hT,B.n),A.a([B.jF,B.lr,B.IE,A.eD(q,q,A.a([A.bFi(1,A.baw(B.qO))],t.a),B.u,"Shred",!1,B.Mf,B.z,"Sac a connected artifact: [this] collects 2 mana.",!1)],l)),new A.a0v(A.dP(!0,B.Q,A.bx("the_soaring_eagle"),"The Soaring Eagle",B.hT,B.n),A.a([B.jF,B.IG,A.VE(B.PZ,"Drop",B.M2,b7,"Sac a card: deal 1 damage to target creature; it consumes 1 mana.")],l)),A.bIe(),new A.Tz(A.dP(!0,B.Q,A.bx("deep_forest_temple"),"Deep Forest Temple",q,B.aS),A.a([B.Za,A.Bk(A.a([A.Bj(B.ce.gpJ().bR(B.G7),B.IA)],a),B.by,"[Prone] creatures have [Unaware]."),A.Bk(A.a([A.Bj($.boS(),B.FN)],a),B.by,"[Prone] creatures with [Transform] can [Transform] at the end of each turn.")],l)),A.bBm()],A.a0("l<aV>"))})
 s($,"bRj","bov",()=>{var q,p,o,n,m=A.p(t.N,t.y_)
 for(q=$.b7Y(),p=0;p<56;++p){o=q[p]
 n=o.ga0()
