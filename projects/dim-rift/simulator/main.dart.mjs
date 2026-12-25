@@ -80,7 +80,7 @@ class CompiledApp {
       AF: x0 => x0.tiltY,
       AG: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
       AH: x0 => x0.unlock(),
-      AI: x0 => x0.groups,
+      AI: (a, s, e) => a.slice(s, e),
       AJ: (x0,x1,x2,x3) => x0.removeEventListener(x1,x2,x3),
       AK: x0 => x0.offsetHeight,
       AL: x0 => x0.getReader(),
@@ -92,7 +92,7 @@ class CompiledApp {
       BF: x0 => x0.tiltX,
       BG: x0 => x0.now(),
       BH: (x0,x1) => x0.lock(x1),
-      BI: x0 => new WeakRef(x0),
+      BI: (a, s, e) => a.splice(s, e),
       BJ: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
       BK: x0 => x0.offsetWidth,
       BL: x0 => x0.value,
@@ -105,7 +105,7 @@ class CompiledApp {
       CF: x0 => x0.pointerType,
       CG: x0 => x0.performance,
       CH: x0 => x0.orientation,
-      CI: x0 => x0.deref(),
+      CI: x0 => x0.pop(),
       CJ: (o, t) => typeof o === t,
       CK: x0 => x0.stopPropagation(),
       CL: x0 => x0.done,
@@ -122,7 +122,7 @@ class CompiledApp {
       DF: x0 => x0.pointerId,
       DG: (d, digits) => d.toFixed(digits),
       DH: (x0,x1) => x0.querySelector(x1),
-      DI: () => globalThis.WeakRef,
+      DI: x0 => x0.input,
       DJ: x0 => x0.data,
       DK: x0 => x0.disabled,
       DL: x0 => x0.read(),
@@ -142,11 +142,7 @@ class CompiledApp {
       EF: x0 => x0.getCoalescedEvents(),
       EG: x0 => x0.maxHeight,
       EH: (x0,x1) => { x0.title = x1 },
-      EI: (o, offsetInBytes, lengthInBytes) => {
-        var dst = new ArrayBuffer(lengthInBytes);
-        new Uint8Array(dst).set(new Uint8Array(o, offsetInBytes, lengthInBytes));
-        return new DataView(dst);
-      },
+      EI: (o, p) => p in o,
       EJ: (wasmFunction,f) => finalizeWrapper(f, function(x0) { return wasmFunction(f,arguments.length,x0) }),
       EK: (x0,x1) => { x0.min = x1 },
       EL: x0 => x0.body,
@@ -158,7 +154,7 @@ class CompiledApp {
       FF: (x0,x1) => x0.getModifierState(x1),
       FG: x0 => x0.maxWidth,
       FH: (x0,x1) => x0.vibrate(x1),
-      FI: (a, s, e) => a.slice(s, e),
+      FI: x0 => x0.groups,
       FJ: x0 => x0.readyState,
       FK: (x0,x1) => { x0.max = x1 },
       FL: (x0,x1) => new OffscreenCanvas(x0,x1),
@@ -770,7 +766,7 @@ class CompiledApp {
       wE: x0 => x0.key,
       wF: (x0,x1) => x0.go(x1),
       wG: (x0,x1,x2,x3) => x0.initEvent(x1,x2,x3),
-      wH: (a, s, e) => a.splice(s, e),
+      wH: x0 => new WeakRef(x0),
       wI: (x0,x1) => new WebSocket(x0,x1),
       wJ: () => globalThis.window.ImageDecoder,
       wK: (x0,x1) => { x0.accept = x1 },
@@ -786,7 +782,7 @@ class CompiledApp {
       xE: x0 => x0.identifier,
       xF: x0 => x0.parentElement,
       xG: x0 => x0.readText(),
-      xH: x0 => x0.pop(),
+      xH: x0 => x0.deref(),
       xI: x0 => x0.reason,
       xJ: () => {
         // On browsers return `globalThis.location.href`
@@ -803,7 +799,7 @@ class CompiledApp {
       yE: x0 => x0.touches,
       yF: (x0,x1) => x0.querySelectorAll(x1),
       yG: x0 => x0.clipboard,
-      yH: x0 => x0.input,
+      yH: () => globalThis.WeakRef,
       yI: x0 => x0.code,
       yJ: (x0,x1,x2) => x0.insertBefore(x1,x2),
       yK: (x0,x1) => x0.querySelector(x1),
@@ -814,7 +810,11 @@ class CompiledApp {
       zE: x0 => x0.pressure,
       zF: (x0,x1) => x0.requestAnimationFrame(x1),
       zG: (x0,x1) => x0.writeText(x1),
-      zH: (o, p) => p in o,
+      zH: (o, offsetInBytes, lengthInBytes) => {
+        var dst = new ArrayBuffer(lengthInBytes);
+        new Uint8Array(dst).set(new Uint8Array(o, offsetInBytes, lengthInBytes));
+        return new DataView(dst);
+      },
       zI: (x0,x1,x2,x3) => x0.addEventListener(x1,x2,x3),
       zJ: x0 => x0.id,
       zK: x0 => x0.length,
