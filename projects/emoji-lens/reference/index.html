@@ -13,7 +13,8 @@
 <p>All emojis in the list.</p>
 <h3 id="emojilenssearch">EmojiLens.search</h3>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#FABD2F">search</span><span style="color:#EBDBB2">(</span><span style="color:#83A598">query</span><span style="color:#EBDBB2">: </span><span style="color:#83A598">string</span><span style="color:#A89984">,</span><span style="color:#83A598"> options</span><span style="color:#8EC07C">?:</span><span style="color:#83A598"> SearchOptions</span><span style="color:#EBDBB2">): </span><span style="color:#83A598">Emoji</span><span style="color:#EBDBB2">[]</span></span></code></pre>
-<p>Finds emojis by name, keyword, or the emoji itself, best matches first. An empty query finds nothing.</p>
+<p>Finds emojis by name, keyword, or the emoji itself, best matches first. Ignores case and punctuation.
+An empty query finds nothing.</p>
 <h3 id="emojilensfindbyemoji">EmojiLens.findByEmoji</h3>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#FABD2F">findByEmoji</span><span style="color:#EBDBB2">(</span><span style="color:#83A598">emoji</span><span style="color:#EBDBB2">: </span><span style="color:#83A598">EmojiString</span><span style="color:#EBDBB2">): </span><span style="color:#83A598">Emoji</span><span style="color:#8EC07C"> |</span><span style="color:#D3869B"> undefined</span></span></code></pre>
 <p>Looks up a single emoji, with or without variation selectors.</p>
@@ -50,7 +51,7 @@ You can use or disable these or create your own filters; the defaults avoid clut
 <h3 id="emojiutilsbyname">EmojiUtils.byName</h3>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#FABD2F">byName</span><span style="color:#EBDBB2">(</span><span style="color:#83A598">name</span><span style="color:#EBDBB2">: </span><span style="color:#83A598">string</span><span style="color:#EBDBB2">): </span><span style="color:#83A598">EmojiString</span></span></code></pre>
 <p>Returns the emoji with that exact name, ignoring case. Throws if there is none.</p>
-<p>Looks through the whole emojilib list, including what a lens excludes by default. Meant for writing the options of
+<p>Looks through the full list, including what a lens excludes by default. Meant for writing the options of
 a lens with names instead of emojis.</p>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#FE8019">new</span><span style="color:#FABD2F"> EmojiLens</span><span style="color:#EBDBB2">(</span><span style="color:#A89984">{</span><span style="color:#EBDBB2"> extraKeywords</span><span style="color:#A89984">:</span><span style="color:#A89984"> {</span><span style="color:#EBDBB2"> [</span><span style="color:#83A598">EmojiUtils</span><span style="color:#A89984">.</span><span style="color:#FABD2F">byName</span><span style="color:#EBDBB2">(</span><span style="color:#A89984">'</span><span style="color:#B8BB26">dodo</span><span style="color:#A89984">'</span><span style="color:#EBDBB2">)]</span><span style="color:#A89984">:</span><span style="color:#EBDBB2"> [</span><span style="color:#A89984">'</span><span style="color:#B8BB26">kiwi</span><span style="color:#A89984">'</span><span style="color:#EBDBB2">] </span><span style="color:#A89984">}</span><span style="color:#A89984"> }</span><span style="color:#EBDBB2">)</span><span style="color:#A89984">;</span></span></code></pre>
 <h3 id="emojiutilsstripvariationselectors">EmojiUtils.stripVariationSelectors</h3>
@@ -62,11 +63,11 @@ emojis. Not meant for display: without them, some emojis show up as black and wh
 <p>How to customize the list of an <a href="#emojilens"><code>EmojiLens</code></a>.</p>
 <h3 id="emojilensoptionsexclude">EmojiLensOptions.exclude</h3>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#83A598">exclude</span><span style="color:#8EC07C">?:</span><span style="color:#83A598"> EmojiFilter</span><span style="color:#EBDBB2">[]</span></span></code></pre>
-<p>Which emojis from the emojilib list to leave out.
+<p>Which emojis from the full list to leave out.
 Defaults to all of <a href="#emojifilters"><code>EmojiFilters</code></a>; pass <code>[]</code> to keep everything.</p>
 <h3 id="emojilensoptionsoverrides">EmojiLensOptions.overrides</h3>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#83A598">overrides</span><span style="color:#8EC07C">?:</span><span style="color:#83A598"> Record</span><span style="color:#8EC07C">&lt;</span><span style="color:#83A598">EmojiString</span><span style="color:#A89984">,</span><span style="color:#83A598"> string</span><span style="color:#8EC07C">&gt;</span></span></code></pre>
-<p>Names, by emoji. Registers or overrides emojis from the emojilib list, even if excluded.</p>
+<p>Names, by emoji. Registers or overrides emojis from the full list, even if excluded.</p>
 <h3 id="emojilensoptionsextrakeywords">EmojiLensOptions.extraKeywords</h3>
 <pre class="astro-code gruvbox-dark-hard" style="background-color:#1d2021;color:#ebdbb2; overflow-x: auto;" tabindex="0" data-language="ts"><code><span class="line"><span style="color:#83A598">extraKeywords</span><span style="color:#8EC07C">?:</span><span style="color:#83A598"> Record</span><span style="color:#8EC07C">&lt;</span><span style="color:#83A598">EmojiString</span><span style="color:#A89984">,</span><span style="color:#83A598"> string</span><span style="color:#EBDBB2">[]</span><span style="color:#8EC07C">&gt;</span></span></code></pre>
 <p>Keywords to add, by emoji, including any in <code>overrides</code>.

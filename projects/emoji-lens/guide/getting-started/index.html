@@ -25,7 +25,7 @@
 <span class="line"><span style="color:#83A598">lens</span><span style="color:#A89984">.</span><span style="color:#FABD2F">search</span><span style="color:#EBDBB2">(</span><span style="color:#A89984">'</span><span style="color:#B8BB26">skul</span><span style="color:#A89984">'</span><span style="color:#EBDBB2">)</span><span style="color:#A89984">;</span><span style="color:#928374;font-style:italic"> // 💀 first</span></span>
 <span class="line"><span style="color:#83A598">lens</span><span style="color:#A89984">.</span><span style="color:#FABD2F">search</span><span style="color:#EBDBB2">(</span><span style="color:#A89984">'</span><span style="color:#B8BB26">🛡️</span><span style="color:#A89984">'</span><span style="color:#EBDBB2">)</span><span style="color:#A89984">;</span><span style="color:#928374;font-style:italic"> // 🛡️</span></span></code></pre>
 <ul>
-<li>Case-insensitive, prefix matching, no typo-tolerance.</li>
+<li>Ignores case and punctuation; prefix matches with no typo-tolerance.</li>
 <li>Sorted by best match; names are stronger than keywords.</li>
 </ul>
 <p>Each result is an object with the <code>emoji</code>, <code>name</code>, and <code>keywords</code>.</p>
@@ -42,8 +42,7 @@
 <span class="line"><span style="color:#83A598">lens</span><span style="color:#A89984">.</span><span style="color:#FABD2F">findByName</span><span style="color:#EBDBB2">(</span><span style="color:#A89984">'</span><span style="color:#B8BB26">dodo</span><span style="color:#A89984">'</span><span style="color:#EBDBB2">)</span><span style="color:#A89984">?.</span><span style="color:#83A598">emoji</span><span style="color:#A89984">;</span></span>
 <span class="line"><span style="color:#928374;font-style:italic">// &gt; '🦤'</span></span></code></pre>
 <p><code>findByName</code> needs the whole name, and throws if several emojis share it. That can only happen if you
-<a href="../customizing/#overrides">override some of them</a>. EmojiLens fixes some duplicated names from <code>emojilib</code>
-out-of-the-box.</p>
+<a href="../customizing/#overrides">override some of them</a>.</p>
 <h2 id="list">List</h2>
 <p><code>lens.emojis</code> returns all emojis for this Lens.</p>
 <h2 id="customize">Customize</h2>
