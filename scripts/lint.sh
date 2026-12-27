@@ -35,7 +35,7 @@ else
 fi
 
 # Check required commands
-require_cmds bun uv shellcheck shfmt actionlint cspell markdownlint
+require_cmds bun uv shellcheck shfmt actionlint
 
 # Astro check (TypeScript + Astro validation)
 run_check "Astro Check" bun run check
@@ -69,13 +69,13 @@ run_check "Actionlint" actionlint
 
 # Markdownlint for markdown files
 if [[ "$FIX" -eq 1 ]]; then
-    run_check "Markdownlint (fix)" markdownlint --fix "src/**/*.md"
+    run_check "Markdownlint (fix)" bun run markdownlint --fix "src/**/*.md"
 else
-    run_check "Markdownlint" markdownlint "src/**/*.md"
+    run_check "Markdownlint" bun run markdownlint "src/**/*.md"
 fi
 
 # CSpell for spell checking
-cspell_version=$(cspell --version)
+cspell_version=$(bun run cspell --version)
 run_check "CSpell $cspell_version" ./scripts/cspell-run.sh
 
 # CSpell dictionary verification
