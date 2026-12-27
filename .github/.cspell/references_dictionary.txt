@@ -2,7 +2,8 @@
 archinstall # https://github.com/archlinux/archinstall
 audioplayers # https://github.com/luanpotter/audioplayers
 codetrace # https://codetrace.com
-CRDB # CockroachDB, https://www.cockroachlabs.com
+comparrot # https://github.com/luanpotter/comparrot
+CRDB #CockroachDB, https://www.cockroachlabs.com
 Cricut # https://cricut.com
 droidcon # https://www.droidcon.com
 Flamecon # Flame community conference, https://www.youtube.com/@FlameEngineDev
